@@ -1,108 +1,124 @@
+# Sobhan Jafari
+
+### Junior Frontend Developer | React & Next.js
+
+I'm a passionate frontend developer interested in building modern web applications and creating clean, intuitive user experiences.
+
+I enjoy exploring new technologies, solving problems, and turning ideas into functional products. I believe in continuous learning and improving through hands-on experience.
+
+---
+
+## 👨‍💻 About Me
+
+- **Name:** Sobhan Jafari
+- **Role:** Junior Frontend Developer
+- **Focus:** Frontend Development
+- **Location:** Iran
+- **Currently Learning:** PostgreSQL, Prisma & Backend Development
+- **Primary Stack:** React, Next.js, TypeScript
+
+I started my journey in web development with a curiosity about how things work behind the scenes. Over time, I became particularly interested in frontend development and building interactive applications.
+
+I prefer learning through practice, experimenting with technologies, and building real-world projects rather than relying solely on theoretical knowledge.
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+- JavaScript
+- TypeScript
+- PHP
+- C#
+- Python
+
+### Frontend Development
+- React.js
+- Next.js
+- HTML5
+- CSS3
+- Tailwind CSS
+- Sass / SCSS
+
+### State Management & Data Fetching
+- Zustand
+- TanStack Query (React Query)
+
+### Backend & Database
+- PostgreSQL
+- MySQL
+- Prisma ORM
+- PHP
+- REST APIs
+
+### Development Tools
+- Git
+- GitHub
+- Git Flow
+- VS Code
+- WebStorm
+- Postman
+- HTTPie
+- Docker
+
+### Operating Systems
+- Linux (Arch-based distributions / Omarchy)
+- Windows
+
+---
+
+## 💡 Strengths
+
+- **Self-Learning:** Ability to independently explore and learn new technologies.
+- **Problem Solving:** Enjoy investigating technical problems and finding practical solutions.
+- **Adaptability:** Comfortable exploring unfamiliar tools and development environments.
+- **Hands-on Mindset:** Prefer building real projects to reinforce technical knowledge.
+- **Curiosity:** Interested in understanding how technologies work internally, not just how to use them.
+
+---
+
+## 🎯 Areas to Improve
+
+- Deepening backend development knowledge and architecture fundamentals.
+- Gaining more experience with production-level applications.
+- Improving software architecture and clean code practices.
+- Strengthening testing and debugging skills.
+- Improving collaboration and development workflows in larger teams.
+
+---
+
+## 🚀 Projects
+
+### Fitrox
+An online sportswear and sports equipment store focused on delivering a clean and modern shopping experience.
+
+- **Live Demo:** https://fit-rox.vercel.app/
+- **Technologies:** Next.js, React, TypeScript, Tailwind CSS
+
+### More Projects
+Explore my repositories to see more of my experiments, projects, and learning journey.
+
+[View All Repositories](https://github.com/sobhanjaferi?tab=repositories)
+
+---
+
+## 📊 GitHub Overview
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sobhanjaferi&show_icons=true&theme=github_dark&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sobhanjaferi&layout=compact&theme=github_dark&hide_border=true)
+
+---
+
+## 📬 Contact & Socials
+
+- **GitHub:** [@sobhanjaferi](https://github.com/sobhanjaferi)
+- **LinkedIn:** [Your LinkedIn Profile](YOUR_LINKEDIN_URL)
+- **Email:** YOUR_EMAIL
+- **Phone:** YOUR_PHONE
+
+---
+
 <p align="center">
-
-# 👋 Hi, I'm Sobhan!
-
-I'm a passionate **Front-End Developer** based in **Karaj, Alborz, Iran 🇮🇷**.  
-I love turning ideas into interactive web experiences 🌟  
-Currently diving deep into **React ⚛️, Next.js, TypeScript, Tailwind CSS**,  
-**React Query (TanStack Query)** and **API Integration** 🚀
-
----
-
-## 🛠️ Technologies & Tools
-
-<p align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="50" height="50"/> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" width="50" height="50"/> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="50" height="50"/> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" width="50" height="50"/> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="50" height="50"/> &nbsp;
-<img src="https://raw.githubusercontent.com/TanStack/query/main/media/emblem-light.svg" alt="React Query" width="50" height="50"/> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" width="50" height="50"/> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" width="50" height="50"/> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="50" height="50"/> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" width="50" height="50"/> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" alt="npm" width="50" height="50"/> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webpack/webpack-original.svg" alt="Webpack" width="50" height="50"/> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" width="50" height="50"/>
-</p>
-
----
-
-## 🏆 My Skills
-
-<p align="center">
-
-| Skill | Logo | Proficiency |
-|:-----:|:----:|:-----------:|
-| HTML5 | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" /> | 97% |
-| CSS3 | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" /> | 98% |
-| JavaScript | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" /> | 90% |
-| TypeScript | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" /> | 88% |
-| React | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" /> | 88% |
-| React Query | <img src="https://raw.githubusercontent.com/TanStack/query/main/media/emblem-light.svg" width="40" /> | 85% |
-| Next.js | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="40" /> | 87% |
-| Tailwind CSS | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="40" /> | 93% |
-| Git | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" /> | 98% |
-
-</p>
-
----
-
-## 📈 What I'm Working On
-- 🎯 Building **modern, responsive web apps** with React & Next.js  
-- ⚡ Managing server-state efficiently using **React Query (TanStack Query)**  
-- 💡 Integrating **REST APIs** and handling async data  
-- 📚 Learning new technologies every day to grow as a developer  
-
----
-
-## 🚀 Featured Projects
-
-<p align="center">
-
-**Portfolio Website**  
-My personal portfolio showcasing projects  
-<br>
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
-<br><br>
-
-**Todo App API**  
-CRUD application with server state management  
-<br>
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![React Query](https://img.shields.io/badge/React_Query-EF4444?style=for-the-badge&logo=reactquery&logoColor=white)
-![JSON Server](https://img.shields.io/badge/JSON_Server-FF6600?style=for-the-badge&logo=api&logoColor=white)
-<br><br>
-
-**Next.js Blog**  
-Blog with SSR and dynamic routing  
-<br>
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-</p>
-
----
-
-## 📬 Connect with Me
-<a href="https://github.com/sobhanjaferi" target="_blank">
-  <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="50" height="50"/>
-</a> &nbsp;
-<a href="https://www.linkedin.com/in/sobhan-jafari-681301396/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="50" height="50"/>
-</a> &nbsp;
-<a href="mailto:sobhanjafarii87@gmail.com" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" width="50" height="50"/>
-</a>
-
----
-
-✨ *Development & testing environment: Linux*  
-
-Stay tuned for my upcoming projects! 😎✨  
-
-![Typing animation](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=500&color=0AB&center=true&vCenter=true&width=500&lines=💻+Coding+React+Apps...;⚡+Using+React+Query...;🖥️+Learning+Next.js...;📝+Building+Projects...)
-
+  <i>Always learning. Always building. Always improving.</i>
 </p>
