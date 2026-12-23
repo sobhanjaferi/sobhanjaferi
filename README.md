@@ -47,9 +47,7 @@ A collection of technologies and tools I work with or explore.
 
 ### 💻 Programming Languages
 
-\<div align="center">
-\<img src="[https://skillicons.dev/icons?i=js,ts,html,css,php,cs,py&theme=dark](https://skillicons.dev/icons?i=js,ts,html,css,php,cs,py\&theme=dark)" />
-\</div>
+\<div align="center"> \<img src="[https://skillicons.dev/icons?i=js,ts,html,css,php,cs,py&theme=dark](https://skillicons.dev/icons?i=js,ts,html,css,php,cs,py\&theme=dark)" /> \</div>
 
 ### 🎨 Frontend Development
 
@@ -65,9 +63,7 @@ A collection of technologies and tools I work with or explore.
 
 ### 🔧 Tools & Workflow
 
-\<div align="center">
-\<img src="[https://skillicons.dev/icons?i=git,github,docker,postman,vscode,webstorm&theme=dark](https://skillicons.dev/icons?i=git,github,docker,postman,vscode,webstorm\&theme=dark)" />
-\</div>
+\<div align="center"> \<img src="[https://skillicons.dev/icons?i=git,github,docker,postman,vscode,webstorm&theme=dark](https://skillicons.dev/icons?i=git,github,docker,postman,vscode,webstorm\&theme=dark)" /> \</div>
 
 ### 🐧 Operating Systems & Environment
 
