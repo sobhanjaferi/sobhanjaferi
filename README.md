@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Sobhan+%F0%9F%91%8B;Frontend+Developer;React+%7C+Next.js+%7C+TypeScript;Always+building+and+learning" alt="Hey, I'm Sobhan - Frontend Developer - React, Next.js, TypeScript" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Sobhan+%F0%9F%91%8B;Frontend+Developer;React+%7C+Next.js+%7C+TypeScript;Recently+exploring+Docker+%F0%9F%90%B3" alt="Hey, I'm Sobhan - Frontend Developer exploring Docker" />
 </p>
 
 <p align="center">
@@ -18,13 +18,14 @@ I'm a frontend developer from Iran who enjoys turning ideas into polished, easy-
 
 - ⚛️ Building with **React, Next.js, and TypeScript**
 - 🎨 Interested in thoughtful UI and great user experiences
+- 🐳 Recently learning **Docker** and exploring containerized development
 - 🌱 Exploring **PostgreSQL and Prisma**
 - 🐧 Happy working in a Linux environment
 
 ## My toolkit
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,sass,postgres,prisma,git,linux&theme=dark&perline=5" alt="JavaScript, TypeScript, React, Next.js, Tailwind CSS, Sass, PostgreSQL, Prisma, Git, and Linux" />
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,sass,postgres,prisma,docker,git,linux&theme=dark&perline=6" alt="JavaScript, TypeScript, React, Next.js, Tailwind CSS, Sass, PostgreSQL, Prisma, Docker, Git, and Linux" />
 </p>
 
 ## A project I'm proud of
