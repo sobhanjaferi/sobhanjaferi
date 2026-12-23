@@ -1,121 +1,164 @@
-\<!-- Animated Header -->
+\<!-- ==================== HEADER ==================== -->
 
 \<div align="center">
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:172554,100:312E81&height=200&section=header&text=Sobhan%20Jafari&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Junior%20Frontend%20Developer&descSize=18&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0D1117,50:172554,100:312E81\&height=200\&section=header\&text=Sobhan%20Jafari\&fontSize=48\&fontColor=ffffff\&fontAlignY=38\&desc=Junior%20Frontend%20Developer\&descSize=18\&descAlignY=58\&animation=fadeIn)" />
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:090E1A,35:172554,70:312E81,100:581C87&height=230&section=header&text=SOBHAN%20JAFARI&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Junior%20Frontend%20Developer&descSize=19&descColor=C4B5FD&descAlignY=59&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:090E1A,35:172554,70:312E81,100:581C87\&height=230\&section=header\&text=SOBHAN%20JAFARI\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=38\&desc=Junior%20Frontend%20Developer\&descSize=19\&descColor=C4B5FD\&descAlignY=59\&animation=fadeIn)" />
 
-\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=550&lines=Frontend+Developer+%F0%9F%92%BB;React+%7C+Next.js+%7C+TypeScript;Building+Ideas+Into+Reality+%F0%9F%9A%80;Always+Learning%2C+Always+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&duration=3000\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=550\&lines=Frontend+Developer+%F0%9F%92%BB;React+%7C+Next.js+%7C+TypeScript;Building+Ideas+Into+Reality+%F0%9F%9A%80;Always+Learning%2C+Always+Building)." alt="Typing SVG" />
-\</a>
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=650&lines=Hey%2C+I](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=19\&duration=2800\&pause=900\&color=60A5FA\&center=true\&vCenter=true\&width=650\&lines=Hey%2C+I)'m+Sobhan+%F0%9F%91%8B;Frontend+Developer+%F0%9F%92%BB;React+%7C+Next.js+%7C+TypeScript;Building+Things+That+Matter+%F0%9F%9A%80;Always+Learning.+Always+Improving." alt="Animated introduction" />
 
-\<img src="[https://komarev.com/ghpvc/?username=sobhanjaferi&style=flat-square&color=blueviolet&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=sobhanjaferi\&style=flat-square\&color=blueviolet\&label=PROFILE+VIEWS)" />
+\<br/>
+
+\<img src="[https://komarev.com/ghpvc/?username=sobhanjaferi&style=for-the-badge&color=6366F1&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=sobhanjaferi\&style=for-the-badge\&color=6366F1\&label=PROFILE+VIEWS)" />
 
 \</div>
 
 ---
 
-## 👋 About Me
+\<!-- ==================== ABOUT ME ==================== -->
 
-Hi! I'm **Sobhan**, a Junior Frontend Developer from Iran 🇮🇷
+## 👨‍💻 About Me
 
-I'm passionate about web development, building modern interfaces, and turning creative ideas into functional applications.
+\<div align="center">
+\<img align="right" width="270" src="[https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif](https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif)" alt="Developer coding animation" />
+\</div>
 
-I enjoy exploring new technologies, solving problems, and learning by building real-world projects.
+Hey! I'm **Sobhan Jafari**, a Junior Frontend Developer from Iran 🇮🇷
 
-- 💻 Currently focused on **Frontend Development**
-- ⚛️ Working with **React, Next.js & TypeScript**
-- 🎨 Interested in UI/UX and responsive web design
-- 🗄️ Exploring **PostgreSQL & Prisma**
-- 🐧 Linux enthusiast and terminal user
-- 🚀 Always learning and building something new
+I'm passionate about creating modern web applications, building clean interfaces, and turning ideas into real products.
 
-\<div align="center"> \<img src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" width="380" alt="Coding animation" /> \</div>
+I enjoy understanding how things work, exploring new technologies, and improving my skills through practical experience.
+
+- ⚛️ Focused on React & Next.js development
+- 💡 Interested in clean code and UI/UX
+- 🗄️ Exploring PostgreSQL, Prisma & backend development
+- 🐧 Linux enthusiast
+- 🚀 Building real-world projects
+- 🎯 Always looking for new challenges
+
+\<br clear="all"/>
 
 ---
 
-## 🧰 Technologies & Tools
+\<!-- ==================== TECH STACK ==================== -->
+
+## 🛠️ Technologies & Tools
+
+A collection of technologies and tools I work with or explore.
 
 ### 💻 Programming Languages
 
-\<p align="left"> \<img src="[https://skillicons.dev/icons?i=js,ts,php,cs,py,html,css&theme=dark](https://skillicons.dev/icons?i=js,ts,php,cs,py,html,css\&theme=dark)" /> \</p>
+\<div align="center">
+\<img src="[https://skillicons.dev/icons?i=js,ts,html,css,php,cs,py&theme=dark](https://skillicons.dev/icons?i=js,ts,html,css,php,cs,py\&theme=dark)" />
+\</div>
 
-### ⚛️ Frontend Development
+### 🎨 Frontend Development
 
-\<p align="left"> \<img src="[https://skillicons.dev/icons?i=react,nextjs,tailwind,sass&theme=dark](https://skillicons.dev/icons?i=react,nextjs,tailwind,sass\&theme=dark)" /> \</p>
+\<div align="center">
+\<img src="[https://skillicons.dev/icons?i=react,nextjs,tailwind,sass&theme=dark](https://skillicons.dev/icons?i=react,nextjs,tailwind,sass\&theme=dark)" />
+\</div>
 
 ### 🗄️ Backend & Databases
 
-\<p align="left"> \<img src="[https://skillicons.dev/icons?i=postgres,mysql,prisma&theme=dark](https://skillicons.dev/icons?i=postgres,mysql,prisma\&theme=dark)" /> \</p>
+\<div align="center">
+\<img src="[https://skillicons.dev/icons?i=postgres,mysql,prisma&theme=dark](https://skillicons.dev/icons?i=postgres,mysql,prisma\&theme=dark)" />
+\</div>
 
-### 🔧 Tools & Development Environment
+### 🔧 Tools & Workflow
 
-\<p align="left"> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,webstorm,docker,postman&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,webstorm,docker,postman\&theme=dark)" /> \</p>
+\<div align="center">
+\<img src="[https://skillicons.dev/icons?i=git,github,docker,postman,vscode,webstorm&theme=dark](https://skillicons.dev/icons?i=git,github,docker,postman,vscode,webstorm\&theme=dark)" />
+\</div>
 
-### 🐧 Operating Systems
+### 🐧 Operating Systems & Environment
 
-\<p align="left">
+\<div align="center">
 \<img src="[https://skillicons.dev/icons?i=linux,arch,windows&theme=dark](https://skillicons.dev/icons?i=linux,arch,windows\&theme=dark)" />
-\</p>
+\</div>
 
-**Daily Driver:** Omarchy Linux (Arch-based)
-**Development Environment:** Hyprland, Kitty, Neovim
+\<div align="center">
+
+|   Environment  | Tools            |
+| :------------: | :--------------- |
+|  Daily Driver  | Omarchy Linux    |
+| Window Manager | Hyprland         |
+|    Terminal    | Kitty            |
+|     Editor     | Neovim / VS Code |
+|      Shell     | Zsh              |
+
+\</div>
 
 ---
 
-## 🧠 Beyond Coding
+\<!-- ==================== PERSONALITY ==================== -->
+
+## 🧩 More About Me
 
 \<table>
 \<tr>
 \<td width="50%" valign="top">
 
-### 💪 Strengths
+\<h3>💪 Strengths\</h3>
 
-- Self-directed learning
-- Problem-solving mindset
+- Independent learning
+- Problem-solving
 - Technical curiosity
 - Adaptability
-- Hands-on learning
-- Persistence in debugging
+- Persistence
+- Learning by building
+- Exploring new technologies
 
 \</td>
 \<td width="50%" valign="top">
 
-### 🌱 Areas to Improve
+\<h3>🌱 Areas to Improve\</h3>
 
 - Software architecture
 - Backend engineering
 - Automated testing
-- Production-level experience
 - System design
-- Team collaboration at scale
+- Production experience
+- Advanced debugging
+- Large-scale collaboration
 
 \</td>
 \</tr>
 \</table>
 
----
-
-## 🚀 Featured Projects
-
 \<div align="center">
 
-\<a href="[https://fit-rox.vercel.app/](https://fit-rox.vercel.app/)">
-\<img src="[https://img.shields.io/badge/FITROX-Visit_Project-111827?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/FITROX-Visit_Project-111827?style=for-the-badge\&logo=vercel\&logoColor=white)" />
-\</a>
+\<img width="350" src="[https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif](https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif)" alt="Working at computer" />
 
 \</div>
 
+---
+
+\<!-- ==================== PROJECTS ==================== -->
+
+## 🚀 Featured Projects
+
 ### 🛍️ Fitrox
 
-An online sportswear and sports equipment store focused on providing a clean, modern, and user-friendly shopping experience.
+\<a href="[https://fit-rox.vercel.app/](https://fit-rox.vercel.app/)">
+\<img width="100%" src="[https://img.shields.io/badge/Visit_Fitrox-0D1117?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Visit_Fitrox-0D1117?style=for-the-badge\&logo=vercel\&logoColor=white)" />
+\</a>
 
-**Tech Stack:** Next.js · React · TypeScript · Tailwind CSS
+An online sportswear and sports equipment store focused on delivering a clean, modern, and user-friendly shopping experience.
 
-[🌐 Live Demo](https://fit-rox.vercel.app/) · [📂 GitHub Repositories](https://github.com/sobhanjaferi?tab=repositories)
+**Built with:**
+
+\<img src="[https://skillicons.dev/icons?i=nextjs,react,ts,tailwind&theme=dark](https://skillicons.dev/icons?i=nextjs,react,ts,tailwind\&theme=dark)" />
+
+### 📂 More Projects
+
+\<a href="[https://github.com/sobhanjaferi?tab=repositories](https://github.com/sobhanjaferi?tab=repositories)">
+\<img src="[https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
 
 ---
 
-## 📊 GitHub Analytics
+\<!-- ==================== GITHUB STATS ==================== -->
+
+## 📊 GitHub Statistics
 
 \<div align="center">
 
@@ -123,27 +166,33 @@ An online sportswear and sports equipment store focused on providing a clean, mo
 
 \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sobhanjaferi&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sobhanjaferi\&layout=compact\&theme=tokyonight\&hide_border=true)" />
 
-\<img width="90%" src="[https://streak-stats.demolab.com?user=sobhanjaferi&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=sobhanjaferi\&theme=tokyonight\&hide_border=true)" />
+\<br/>\<br/>
+
+\<img width="75%" src="[https://streak-stats.demolab.com?user=sobhanjaferi&theme=tokyonight&hide_border=true&border_radius=12](https://streak-stats.demolab.com?user=sobhanjaferi\&theme=tokyonight\&hide_border=true\&border_radius=12)" />
 
 \</div>
 
 ---
 
+\<!-- ==================== CONTACT ==================== -->
+
 ## 🤝 Let's Connect
 
-I'm always happy to connect with developers, exchange ideas, learn new things, and collaborate on interesting projects.
+I'm always open to meeting developers, sharing ideas, learning from others, and collaborating on interesting projects.
 
 \<div align="center">
 
 \<a href="[https://github.com/sobhanjaferi](https://github.com/sobhanjaferi)">
 \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
 \</a>
+
 \<a href="YOUR_LINKEDIN_URL">
 \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
 \</a>
-\<a href="mailto\:YOUR_EMAIL">
-\<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-\</a>
+
+\<a href="mailto\:YOUR_EMAIL"> \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+
+\<a href="[https://t.me/YOUR_TELEGRAM_USERNAME](https://t.me/YOUR_TELEGRAM_USERNAME)"> \<img src="[https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge\&logo=telegram\&logoColor=white)" /> \</a>
 
 \</div>
 
@@ -151,8 +200,10 @@ I'm always happy to connect with developers, exchange ideas, learn new things, a
 
 \<div align="center">
 
-### ✨ A little progress every day adds up to big results.
+### 💜 Keep learning. Keep building. Keep growing.
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:312E81,100:0D1117&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:312E81,100:0D1117\&height=100\&section=footer)" />
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Code.+Create.+Repeat.;One+commit+at+a+time](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=16\&duration=3000\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=500\&lines=Code.+Create.+Repeat.;One+commit+at+a+time)." alt="Animated footer text" />
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:581C87,50:312E81,100:090E1A&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:581C87,50:312E81,100:090E1A\&height=120\&section=footer)" />
 
 \</div>
