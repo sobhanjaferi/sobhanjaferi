@@ -24,11 +24,10 @@ My main tools are **React, Next.js, and TypeScript**. Lately, I've been learning
   <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,sass,postgres,prisma,docker,git,linux&theme=dark&perline=6" alt="JavaScript, TypeScript, React, Next.js, Tailwind CSS, Sass, PostgreSQL, Prisma, Docker, Git, and Linux" />
 </p>
 
-<p align="center"><strong>Currently learning</strong></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Zustand-state%20management-443E38?style=flat-square" alt="Zustand - learning state management" />
-  <img src="https://img.shields.io/badge/TanStack%20Query-server%20state-00A98F?style=flat-square" alt="TanStack Query - learning server state" />
-</p>
+### Currently learning
+
+- **Zustand** — client-side state management
+- **TanStack Query** — server-state management and data fetching
 
 ## A project I'm proud of
 
