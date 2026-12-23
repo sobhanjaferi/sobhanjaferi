@@ -12,15 +12,11 @@
 
 ---
 
-## Hey, I'm Sobhan 👋
+## A little about me
 
-I'm a frontend developer from Iran who enjoys turning ideas into polished, easy-to-use web experiences.
+Hi, I'm **Sobhan Jafari**, a frontend developer from **Iran**. I enjoy turning ideas into practical web products and creating interfaces that feel clear and easy to use.
 
-- ⚛️ Building with **React, Next.js, and TypeScript**
-- 🎨 Interested in thoughtful UI and great user experiences
-- 🐳 Recently learning **Docker** and exploring containerized development
-- 🌱 Exploring **PostgreSQL and Prisma**
-- 🐧 Happy working in a Linux environment
+My main tools are **React, Next.js, and TypeScript**. Lately, I've been learning **Docker** to make development environments easier to run and share, while exploring **PostgreSQL and Prisma** on the backend. I also enjoy working in a Linux environment and learning by building real projects.
 
 ## My toolkit
 
@@ -49,6 +45,20 @@ A clean, modern shopping experience for sportswear and sports equipment.
 
 <p align="center">
   <img width="70%" src="https://streak-stats.demolab.com?user=sobhanjaferi&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+## Find me online
+
+<p align="center">
+  <a href="https://github.com/sobhanjaferi">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/sobhan-jafari">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:sobhanjafarii87@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" />
+  </a>
 </p>
 
 <p align="center">
