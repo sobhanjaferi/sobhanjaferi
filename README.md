@@ -16,27 +16,13 @@
 
 Hi, I'm **Sobhan Jafari**, a frontend developer from **Iran**. I enjoy turning ideas into practical web products and creating interfaces that feel clear and easy to use.
 
-My main tools are **React, Next.js, and TypeScript**. Lately, I've been learning **Docker** to make development environments easier to run and share, while exploring **PostgreSQL and Prisma** on the backend. I'm also learning **Zustand** for client-side state and **TanStack Query** for fetching and managing server data. I enjoy working in a Linux environment and learning by building real projects.
+My main tools are **React, Next.js, and TypeScript**. Lately, I've been learning **Docker** to make development environments easier to run and share, while exploring **PostgreSQL and Prisma** on the backend. I enjoy working in a Linux environment and learning by building real projects.
 
 ## My toolkit
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,sass,postgres,prisma,docker,git,linux&theme=dark&perline=6" alt="JavaScript, TypeScript, React, Next.js, Tailwind CSS, Sass, PostgreSQL, Prisma, Docker, Git, and Linux" />
 </p>
-
-### Currently learning
-
-<p align="center">
-  <a href="https://zustand.docs.pmnd.rs/">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/zustand/zustand-plain.svg" width="48" height="48" alt="Zustand" />
-  </a>
-  <a href="https://tanstack.com/query/latest/docs/framework/react/overview">
-    <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@develop/icons/tanstack.svg" width="48" height="48" alt="TanStack Query" />
-  </a>
-</p>
-
-- **Zustand** — client-side state management
-- **TanStack Query** — server-state management and data fetching
 
 ## A project I'm proud of
 
