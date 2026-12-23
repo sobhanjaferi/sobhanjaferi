@@ -26,6 +26,15 @@ My main tools are **React, Next.js, and TypeScript**. Lately, I've been learning
 
 ### Currently learning
 
+<p align="center">
+  <a href="https://zustand.docs.pmnd.rs/">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/zustand/zustand-plain.svg" width="48" height="48" alt="Zustand" />
+  </a>
+  <a href="https://tanstack.com/query/latest/docs/framework/react/overview">
+    <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@develop/icons/tanstack.svg" width="48" height="48" alt="TanStack Query" />
+  </a>
+</p>
+
 - **Zustand** — client-side state management
 - **TanStack Query** — server-state management and data fetching
 
