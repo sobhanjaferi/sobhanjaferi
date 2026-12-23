@@ -16,12 +16,12 @@
 
 Hi, I'm **Sobhan Jafari**, a frontend developer from **Iran**. I enjoy turning ideas into practical web products and creating interfaces that feel clear and easy to use.
 
-My main tools are **React, Next.js, and TypeScript**. Lately, I've been learning **Docker** to make development environments easier to run and share, while exploring **PostgreSQL and Prisma** on the backend. I also enjoy working in a Linux environment and learning by building real projects.
+My main tools are **React, Next.js, and TypeScript**. Lately, I've been learning **Docker** to make development environments easier to run and share, while exploring **PostgreSQL and Prisma** on the backend. I'm also learning **Zustand** for client-side state and **TanStack Query** for fetching and managing server data. I enjoy working in a Linux environment and learning by building real projects.
 
 ## My toolkit
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,sass,postgres,prisma,docker,git,linux&theme=dark&perline=6" alt="JavaScript, TypeScript, React, Next.js, Tailwind CSS, Sass, PostgreSQL, Prisma, Docker, Git, and Linux" />
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,sass,postgres,prisma,zustand,tanstack,docker,git,linux&theme=dark&perline=6" alt="JavaScript, TypeScript, React, Next.js, Tailwind CSS, Sass, PostgreSQL, Prisma, Zustand, TanStack, Docker, Git, and Linux" />
 </p>
 
 ## A project I'm proud of
